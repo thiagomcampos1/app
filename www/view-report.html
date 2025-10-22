@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html class="h-full bg-gray-100">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <link href="css/style.css" rel="stylesheet">
+    <title>Visualizar Laudo</title>
+</head>
+<body class="h-full">
+    <nav class="bg-white p-4 shadow-lg">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="javascript:history.go(-1)" class="text-blue-600 font-medium">
+                &lt; Voltar
+            </a>
+            <h1 class="text-xl font-bold text-blue-600">Laudo Completo</h1>
+            <div class="w-16"></div> </div>
+    </nav>
+    
+    <main class="p-4">
+        <div class="w-full max-w-lg p-6 bg-white rounded-2xl shadow-xl mx-auto mb-6 flex flex-col items-center">
+            <img src="img/logo.png" alt="Logo" class="w-32 h-32 mb-4">
+            <h2 class="text-2xl font-bold text-gray-800">Relatório Cautelar de Veículo</h2>
+        </div>
+
+        <div class="w-full max-w-lg p-6 bg-white rounded-2xl shadow-xl mx-auto mb-6">
+            <h3 class="text-xl font-bold text-gray-800 mb-4 border-b pb-2">Informações do Veículo</h3>
+            <div id="detailsContent" class="space-y-2">
+                <p class="text-lg"><strong>Placa:</strong> <span id="placa" class="text-blue-600 font-semibold">...</span></p>
+                <p><strong>Modelo:</strong> <span id="modelo">...</span></p>
+                <p><strong>Ano:</strong> <span id="ano">...</span></p>
+                <p><strong>Chassi:</strong> <span id="chassi">...</span></p>
+                <p><strong>RENAVAM:</strong> <span id="renavam">...</span></p>
+                <p><strong>Cor:</strong> <span id="cor">...</span></p>
+                <p><strong>KM:</strong> <span id="km">...</span></p>
+            </div>
+        </div>
+
+        <div class="w-full max-w-lg p-6 bg-white rounded-2xl shadow-xl mx-auto mb-6">
+            <h3 class="text-xl font-bold text-gray-800 mb-4 border-b pb-2">Fotografias do Laudo</h3>
+            <div id="photoGallery" class="grid grid-cols-2 gap-4">
+                <p class="text-gray-500 col-span-2">Nenhuma foto adicionada.</p>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+    <script src="js/firebase-config.js"></script>
+    <script src="js/view-report.js"></script> </body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html class="h-full bg-gray-100">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <link href="css/style.css" rel="stylesheet">
+    <title>Detalhes do Veículo</title>
+</head>
+<body class="h-full pb-20">
+    <nav class="bg-white p-4 shadow-lg">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="index.html" class="text-blue-600 font-medium">
+                &lt; Voltar
+            </a>
+            <h1 id="vehicleTitle" class="text-xl font-bold text-blue-600">Carregando...</h1>
+            <div class="w-16"></div> </div>
+    </nav>
+    
+    <main class="p-4">
+        <div class="w-full max-w-lg p-6 bg-white rounded-2xl shadow-xl mx-auto mb-6">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">Detalhes do Veículo</h2>
+            <div id="detailsContent" class="space-y-2">
+                <p><strong>Placa:</strong> <span id="placa">...</span></p>
+                <p><strong>Modelo:</strong> <span id="modelo">...</span></p>
+                <p><strong>Ano:</strong> <span id="ano">...</span></p>
+                <p><strong>Chassi:</strong> <span id="chassi">...</span></p>
+                <p><strong>RENAVAM:</strong> <span id="renavam">...</span></p>
+                <p><strong>Cor:</strong> <span id="cor">...</span></p>
+                <p><strong>KM:</strong> <span id="km">...</span></p>
+            </div>
+        </div>
+
+        <div class="w-full max-w-lg p-6 bg-white rounded-2xl shadow-xl mx-auto mb-6">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">Adicionar Fotos</h2>
+            <form id="uploadPhotoForm" class="space-y-4">
+                <div class="file-input-wrapper">
+                    <input type="file" id="photo" name="photo" class="file-input" accept="image/jpeg" required>
+                    <label for="photo" class="btn btn-secondary file-input-label">Escolher Arquivo (JPEG)</label>
+                    <span class="file-name text-sm text-gray-500">Nenhum arquivo...</span>
+                </div>
+                <button type="submit" id="savePhotoButton" class="w-full py-3 px-4 rounded-lg shadow-sm text-lg font-medium text-white bg-blue-600 hover:bg-blue-700">
+                    Enviar Foto
+                </button>
+                <div id="uploadMessage" class="text-center text-blue-500 font-medium"></div>
+            </form>
+        </div>
+
+        <div class="w-full max-w-lg p-6 bg-white rounded-2xl shadow-xl mx-auto mb-6">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">Fotos do Laudo</h2>
+            <div id="photoGallery" class="grid grid-cols-3 gap-4">
+                <p class="text-gray-500 col-span-3">Nenhuma foto adicionada.</p>
+            </div>
+        </div>
+
+        <div class="w-full max-w-lg p-6 bg-white rounded-2xl shadow-xl mx-auto">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">Exportar</h2>
+            <a id="viewReportButton" href="#" class="block w-full text-center py-3 px-4 rounded-lg shadow-sm text-lg font-medium text-white bg-green-600 hover:bg-green-700">
+                Visualizar Laudo Completo
+            </a>
+        </div>
+    </main>
+
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+    <script src="js/firebase-config.js"></script>
+    <script src="js/vehicle-details.js"></script> 
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html class="h-full bg-gradient-to-b from-blue-50 to-gray-100">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <link href="css/style.css" rel="stylesheet">
+    <title>Login</title>
+</head>
+<body class="h-full flex items-center justify-center p-4">
+    <div class="w-full max-w-md p-8 pt-6 space-y-6 bg-white rounded-2xl shadow-2xl">
+        <div class="flex justify-center">
+            <img src="img/logo.png" alt="Logo Laudo Cautelar" class="w-32 h-32">
+        </div>
+        
+        <h2 class="text-3xl font-bold text-center text-gray-900">Login</h2>
+        
+        <form id="loginForm" class="space-y-6">
+            <div>
+                <label for="email" class="text-sm font-medium text-gray-700">Email</label>
+                <input id="email" type="email" required class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+            </div>
+            <div>
+                <label for="password" class="text-sm font-medium text-gray-700">Senha</label>
+                <input id="password" type="password" required class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500">
+            </div>
+            <button type="submit" class="w-full py-3 px-4 rounded-lg shadow-sm text-lg font-medium text-white bg-blue-600 hover:bg-blue-700 focus:outline-none">
+                Entrar
+            </button>
+            <div id="message" class="text-center text-red-500 font-medium"></div>
+            <p class="text-center text-sm text-gray-600">
+                Não tem conta? <a href="register.html" class="font-medium text-blue-600 hover:text-blue-500">Cadastre-se</a>
+            </p>
+        </form>
+    </div>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+    <script src="js/firebase-config.js"></script>
+    <script src="js/auth.js"></script>
+</body>
+</html>
